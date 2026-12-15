@@ -19,6 +19,12 @@
       "filterable": 1
     }
   ],
-  "parses": [],
+  "parses": [
+    {
+      "name": "通用解析",
+      "type": 1,
+      "url": "https://jx.m3u8.tv/jiexi/?url="
+    }
+  ],
   "lives": []
 }
